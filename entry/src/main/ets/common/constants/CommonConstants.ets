@@ -28,7 +28,7 @@ export class CommonConstants {
   static readonly DEFAULT_LIGHT: number = 300;
 
   /** 虚拟房间地址（可在界面修改） */
-  static readonly ROOM_URL: string = 'https://spiritual-nationally-foot-occasion.trycloudflare.com';
+  static readonly ROOM_URL: string = 'http://127.0.0.1:8765';
 
   /** 日志 TAG */
   static readonly TAG: string = 'DormLogic';
